@@ -1,0 +1,2 @@
+Model,Architecture,Learning_Rate,MAE,RMSE,R2
+Neural Network (MLPRegressor),"(256, 128, 64)",0.001,17575.24755889,27843.347324238464,0.8989284198249922
