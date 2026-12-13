@@ -31,3 +31,10 @@ data/raw/
 # Serialized Python data and models
 *.pkl
 *.joblib
+
+# Random Forest project datasets
+/data/train.csv
+/data/test.csv
+
+# Generated model outputs
+/outputs/ 
