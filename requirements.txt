@@ -1,0 +1,24 @@
+# House Price Prediction - project dependencies
+# Install from the project root with:
+#   python -m pip install -r requirements.txt
+
+# Core data processing
+numpy
+pandas
+scipy
+
+# Machine learning and saved model loading
+scikit-learn
+joblib
+
+# Visualizations used in notebooks and the demo
+matplotlib
+seaborn
+plotly
+
+# Interactive demo application
+streamlit==1.68.0
+
+# Notebook environment
+jupyter
+ipykernel
